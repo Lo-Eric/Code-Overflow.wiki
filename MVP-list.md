@@ -1,6 +1,6 @@
 **1. Production README**
 
-**2. Hosting on Heroku **
+**2. Hosting on Heroku**
 
 3. Authentication
 * Users can sign up, log in, or logout.
