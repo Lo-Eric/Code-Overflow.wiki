@@ -1,25 +1,18 @@
-1. New account creation, login, and guest/demo login
+1. Production README
 
-2. A production README 
+2. Hosting on Heroku 
 
-3. Hosting on Heroku
+3. Authentication
+* Users can sign up, log in, or logout.
+* Users can demo log-in or log in as a guest. 
+4. Users can ask questions
 
-4. Feature 1
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
 
-5. Feature 2
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+5. Users can answer questions
 
-6. Feature 3
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
 
-7. Feature 4
-Adequate styling
-Smooth, bug-free navigation
-Adequate and appropriate seeds to demonstrate the feature
+6. Users can search for questions
+
+
+7. Users can upvote/downvote questions
+
