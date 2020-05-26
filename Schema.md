@@ -1,4 +1,4 @@
-Users:
+**Users:**
 * id: integer, not null
 * username: string, not null
 * email: string, not null
