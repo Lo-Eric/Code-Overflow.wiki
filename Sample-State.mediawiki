@@ -1,4 +1,4 @@
-(work in progress, need to ask TA for clarification today)
+(work in progress, will ask TA for clarification today)
 
 {
   entities: {
