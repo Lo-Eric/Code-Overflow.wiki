@@ -1,4 +1,4 @@
-(work in progress)
+(work in progress, need to ask TA for clarification today)
 
 {
   entities: {
