@@ -1,5 +1,5 @@
 **Users:**
-* id: integer, not null
+* id: integer, not null, primary key
 * username: string, not null
 * email: string, not null
 * password_digest: string, not null
@@ -8,21 +8,24 @@
 * timestamps
 
 **Questions:**
+* id: integer, not null, primary key
 * asker_id: integer, not null (foreign key pointing to Users table)
 * title: string, not null
 * body/content: text, not null
 * tag: string, not null
-* votes: integer, not null
-* answers: integer, not null
-* views: integer, not null
+* answers: integer, not null (ask TA)
 * timestamps
 
 **Answers:**
+* question_id: integer, not null (foreign key pointing to Questions table)
 * answerer_id: integer, not null (foreign key pointing to Users table)
 * body: text, not null
 * votes: integer, not null
 * timestamps 
 
+**Votes:**
+
+**Tags:**
 
 
 
