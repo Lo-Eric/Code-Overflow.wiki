@@ -17,6 +17,7 @@
 * timestamps
 
 **Answers:**
+* id: integer, not null, primary key
 * question_id: integer, not null (foreign key pointing to Questions table)
 * answerer_id: integer, not null (foreign key pointing to Users table)
 * body: text, not null
