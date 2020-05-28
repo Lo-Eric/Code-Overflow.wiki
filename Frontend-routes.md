@@ -1,1 +1,15 @@
-text
+* Root
+  * App
+    * NavBar - Top
+    * Main Component
+    * NavBar - Left
+    * Blog - Right-1
+    * Custom Filters - Right-2
+    * Watched Tags - Right-3
+    * Ignored Tags - Right-4
+    * Hot Network Questions - Right-5
+    * Footer
+
+* Routes
+  */ 
+    * 
