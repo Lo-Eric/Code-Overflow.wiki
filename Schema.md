@@ -9,7 +9,7 @@
 
 **Questions:**
 * id: integer, not null, primary key
-* asker_id: integer, not null (foreign key pointing to Users table)
+* asker_id: integer, not null (foreign key pointing to users table)
 * title: string, not null
 * body/content: text, not null
 * tag: string, not null
@@ -18,14 +18,16 @@
 
 **Answers:**
 * id: integer, not null, primary key
-* question_id: integer, not null (foreign key pointing to Questions table)
-* answerer_id: integer, not null (foreign key pointing to Users table)
+* question_id: integer, not null (foreign key pointing to questions table)
+* answerer_id: integer, not null (foreign key pointing to users table)
 * body: text, not null
 * votes: integer, not null
 * timestamps 
 
 **Votes:**
 * id: integer, not null, primary key
+* user_id: integer, not null (foreign key pointing to users table)
+* question_id: integer, not null (foreign key pointing to questions table) 
 
 
 **Tags:**
