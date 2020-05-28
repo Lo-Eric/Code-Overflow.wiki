@@ -11,5 +11,7 @@
     * Footer
 
 * Routes
-  */ 
-    * 
+  * /login - SessionForm
+  * /signup - SessionForm
+  * /home - UserIn 
+     
