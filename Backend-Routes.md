@@ -4,7 +4,7 @@
 * Get => StaticPagesController#root
 
 ## **Questions:**
-* GET => /api/questions -- shows all questions
+* GET => /api/questions, __shows all questions
 
 
 Session: Get => 
