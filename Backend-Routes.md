@@ -1,9 +1,9 @@
 (work in progress)
 
-**HTML: **
+**HTML:**
 Get => StaticPagesController#root
 
-**Questions: **
+**Questions:**
 * GET => /api/questions
   * -shows all questions
 
