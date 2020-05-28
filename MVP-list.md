@@ -10,11 +10,10 @@
 * Users must be logged in to post a question. 
 * Questions require a title, body, and tag(s).
 * Links, images, and additional styling can be added to questions.
+
 **5. Users can answer questions**
 * Users must be logged in to answer a question. 
 * Users can answer other people's questions.
-* Users can share a link to specific questions via email, Twitter, or Facebook.
-
 **6. Users can search for questions**
 * Users do not have to be logged in to search for questions.
 * Users can search by tag(s), author, and exact phrase(s) within the title/body of the question. 
