@@ -1,3 +1,5 @@
+(Will ask a TA for clarification today, along with backend)
+
 * Root
   * App
     * NavBar - Top
