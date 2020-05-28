@@ -25,6 +25,8 @@
 * timestamps 
 
 **Votes:**
+* id: integer, not null, primary key
+
 
 **Tags:**
 
