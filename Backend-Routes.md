@@ -11,8 +11,12 @@
 * DELETE => /api/questions/question_idm delete a specific question
 
 ## **Users:**
+* GET => /api/users, shows all users
+* GET => /api/users/:user_id, shows a specific user
 
 ## **Tags:**
+* GET => /api/tags, shows all tags
+* GET => /api/tags/:tag_id, shows all questions for a specific tag
 
 ## **Session:** 
 * POST => /api/session, log in
