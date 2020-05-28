@@ -14,6 +14,7 @@
 **5. Users can answer questions**
 * Users must be logged in to answer a question. 
 * Users can answer other people's questions.
+
 **6. Users can search for questions**
 * Users do not have to be logged in to search for questions.
 * Users can search by tag(s), author, and exact phrase(s) within the title/body of the question. 
