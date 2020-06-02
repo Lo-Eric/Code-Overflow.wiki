@@ -15,5 +15,6 @@
 * Routes
   * /login - Session_Form
   * /signup - Session_Form
-  * /home - User_index
+  * /home - Splash page
+
      
