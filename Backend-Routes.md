@@ -8,7 +8,7 @@
 * POST => /api/questions, create questions
 * GET => /api/questions/:question_id, show a specific question
 * PATCH => /api/questions/:question_id, edit a specific question
-* DELETE => /api/questions/question_idm delete a specific question
+* DELETE => /api/questions/question_id, delete a specific question
 
 ## **Users:**
 * GET => /api/users, shows all users
@@ -16,6 +16,9 @@
 * POST => /api/users/:user_id, create a new user
 * PATCH => /api/users/:user_id, edit user information 
 * DELETE => /api/users/:user_id, delete an account
+
+## **Answers:**
+* GET => /api/questions/:question_id/answers, shows all answers for a specific questions
 
 ## **Tags:**
 * GET => /api/tags, shows all tags
