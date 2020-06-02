@@ -16,5 +16,5 @@
   * /login - Session_Form
   * /signup - Session_Form
   * /home - Splash page
-
+  * /users/:user_id - individual user profile page
      
