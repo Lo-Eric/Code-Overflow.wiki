@@ -21,7 +21,5 @@
      - Session_Form
   * /users/:user_id 
      -ProfileComponent
-     -QuestionsIndex
-     -QuestionItem
   * /questions/:question_id
      -QuestionShow
