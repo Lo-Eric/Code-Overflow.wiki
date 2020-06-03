@@ -22,6 +22,6 @@
   * /users/:user_id 
      -ProfileComponent
      -QuestionsIndex
-       -QuestionItem
+     -QuestionItem
   * /questions/:question_id
      -QuestionShow
