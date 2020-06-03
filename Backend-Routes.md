@@ -22,6 +22,9 @@
 * PATCH => /api/questions/:question_id/answers, edit an answer 
 * DELETE => /api/questions/:question_id/answers, delete an answer
 
+## **Votes:**
+* PATCH => /api/questions/:question_id/votes, add or remove votes to a question
+* PATCH => /api/questions/:answer_id/vote, add or remove votes to an answer
 
 ## **Tags:**
 * GET => /api/tags, shows all tags
