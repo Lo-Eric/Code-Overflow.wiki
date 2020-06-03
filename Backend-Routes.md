@@ -11,7 +11,6 @@
 * DELETE => /api/questions/question_id, delete a specific question
 
 ## **Users:**
-* GET => /api/users, shows all users
 * GET => /api/users/:user_id, shows a specific user
 * POST => /api/users/:user_id, create a new user
 * PATCH => /api/users/:user_id, edit user information 
