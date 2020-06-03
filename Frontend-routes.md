@@ -13,8 +13,11 @@
     * Footer
 
 * Routes
-  * / - Splash page 
-  * /login - Session_Form
-  * /signup - Session_Form
-  * /users/:user_id - individual user profile page
+  * / 
+     - Splash page 
+  * /login 
+     - Session_Form
+  * /signup 
+     - Session_Form
+  * /users/:user_id 
      
