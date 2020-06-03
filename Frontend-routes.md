@@ -20,6 +20,8 @@
   * /signup 
      - Session_Form
   * /users/:user_id 
-     -ProfileComponent
+     - ProfileComponent
+     - QuestionsIndex
+       - QuestionItem
   * /questions/:question_id
-     -QuestionShow
+     - QuestionShow
