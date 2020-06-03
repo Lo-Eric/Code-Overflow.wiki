@@ -24,3 +24,5 @@
      - QuestionsIndex, QuestionItem
   * /questions/:question_id
      - QuestionShow
+  * /questions/new
+     - QuestionForm
