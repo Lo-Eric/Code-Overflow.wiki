@@ -25,9 +25,10 @@
 * timestamps 
 
 **Votes:**
+(Polymorphic associations)
 * id: integer, not null, primary key
-* user_id: integer, not null (foreign key pointing to users table)
-* question_id: integer, not null (foreign key pointing to questions table) 
+* votable_id: integer, not null 
+* votable_type: string, not null 
 
 
 **Tags:**
