@@ -18,7 +18,7 @@
 * DELETE => /api/users/:user_id, delete an account
 
 ## **Answers:**
-* GET => /api/questions/:question_id/answers, shows all answers for a specific questions
+* GET => /api/questions/:question_id/answers, shows all answers for a specific question
 * POST => /api/questions/:question_id/answers, create answer for a question 
 * PATCH => /api/questions/:question_id/answers, edit an answer 
 * DELETE => /api/questions/:question_id/answers, delete an answer
