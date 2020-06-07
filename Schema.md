@@ -5,7 +5,6 @@
 * password_digest: string, not null
 * session_token: string, not null
 * indexed on username, session_token, email, unique: true
-* timestamps
 
 **Questions:**
 * id: integer, not null, primary key
@@ -13,16 +12,13 @@
 * title: string, not null
 * body/content: text, not null
 * tag: string, not null
-* answers: integer, not null (ask TA)
-* timestamps
-
 **Answers:**
 * id: integer, not null, primary key
 * question_id: integer, not null (foreign key pointing to questions table)
 * answerer_id: integer, not null (foreign key pointing to users table)
 * body: text, not null
 * votes: integer, not null
-* timestamps 
+
 
 **Votes:**
 (Polymorphic associations)
