@@ -11,6 +11,7 @@
 * asker_id: integer, not null (foreign key pointing to users table)
 * title: string, not null
 * body/content: text, not null
+
 **Answers:**
 * id: integer, not null, primary key
 * question_id: integer, not null (foreign key pointing to questions table)
