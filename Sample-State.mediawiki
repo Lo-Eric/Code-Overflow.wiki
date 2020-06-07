@@ -2,30 +2,44 @@
 
 {
   entities: {
-    questions: {
+    users: {
       1: {
         id: 1,
-        body: "sample body of first question",
-        asker_id: 2,
-        answers: [2, 5, 6],
-        tags: "coding", "python" 
+        username: "Tim123"
       }
       2: {
         id: 2,
+        username: Sarah123"
+    }
+    questions: {
+      1: {
+        id: 1,
+        title: "Sample title 1"
+        body: "Sample body of first question",
+        asker_id: 2,
+        answers: [2, 5, 6],
+        tag_id: [1, 8, 10]
+      }
+      2: {
+        id: 2,
+        title: "Sample title 2",
         body: "sample body of second question",
         asker_id: 4,
         answers: [1, 9],
-        tags: "business", "finance"
+        tag_id: [2, 3]
       }
+    }
     answers: {
       5: {
         id: 5,
         answerer_id: 10,
+        question_id: 5,
         body: "sample body of first answer"
       }
       6: {
         id: 6, 
         answerer_id: 12,
+        question_id: 7,
         body: "sample body of second answer"
       }
   }
@@ -34,6 +48,9 @@
   }
   errors: {
     login: ["Incorrect login information"],
+    signup: ["Password has to be great than 6 characters"]
+    question/answer title: ["Title cannot be empty"] 
+    question/answer body: ["Body cannot be empty"]
   }
   session: {currentUserID: 15}
 }
