@@ -32,8 +32,12 @@
 
 
 **Tags:**
+* id: integer, not null, primary key
+* name: string, not null, primary key
 
-
+**Taggings:** 
+* user_id: string, not null, foreign key
+* tag_id: id, not null, foreign key
 
 
 
