@@ -27,8 +27,9 @@
 * PATCH => /api/questions/:answer_id/vote, add or remove votes to an answer
 
 ## **Tags:**
-* GET => /api/tags, shows all tags
 * GET => /api/tags/:tag_id, shows all questions for a specific tag
+* POST => /api/tags, create a new tag
+* DELETE => /api/tags/:tag_id, delete a specific tag
 
 ## **Session:** 
 * POST => /api/session, log in
